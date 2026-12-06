@@ -18,5 +18,5 @@ for f in listdir(x):
   else:c+=[a]
  d=h(c or[0])
  r=sorted((-1/(1+exp(-b-(t:=(s*a+40*d)/(s+40))*(23+56*t)-10*d)),i)for i,a,s,b in e)
- k=-sum(p for p,_ in r)
+ k=-sum(a for a,_ in r)
  dump([i for _,i in r[:min(10,round(k)or 1)if r and d>-.018 and r[0][0]<-.22 else 0]],open(o+"/"+f[:-2]+"out","w"))
